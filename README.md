@@ -1,0 +1,2 @@
+# kritmokey
+investment_simulator
