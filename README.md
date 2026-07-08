@@ -1,2 +1,2 @@
-# kritmokey
+# kritmonky
 investment_simulator
